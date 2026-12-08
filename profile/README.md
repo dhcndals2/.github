@@ -56,7 +56,7 @@
 
 ### 🐾 [SpotMicro: RL → Classic Control](https://github.com/dhcndals2/spotmicro-rl-to-classic-control)
 
-<a href="https://github.com/dhcndals2/spotmicro-rl-to-classic-control"><img src="https://raw.githubusercontent.com/dhcndals2/spotmicro-rl-to-classic-control/main/media/rhythm_gait.gif" height="170" alt="Kinematic rhythm gait"> <img src="https://raw.githubusercontent.com/dhcndals2/spotmicro-rl-to-classic-control/main/media/rl_sim2real.gif" height="170" alt="RL sim2real attempt"></a>
+<a href="https://github.com/dhcndals2/spotmicro-rl-to-classic-control"><img src="https://raw.githubusercontent.com/dhcndals2/spotmicro-rl-to-classic-control/main/media/card.gif" height="170" alt="SpotMicro rhythm gait and RL sim2real"></a>
 
 소형 4족 로봇 RL 보행 시도와 전통 제어로의 전환
 
