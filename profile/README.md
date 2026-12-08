@@ -13,11 +13,11 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🛞 [Wheel-Legged Balance RL](https://github.com/dhcndals2/wheel-legged-balance-rl)
+### 🛞 [X-STRIX: Wheel-Legged Patrol RL](https://github.com/dhcndals2/wheel-legged-balance-rl)
 
 <a href="https://github.com/dhcndals2/wheel-legged-balance-rl"><img src="https://raw.githubusercontent.com/dhcndals2/wheel-legged-balance-rl/main/media/final_run.gif" height="170" alt="Wheel-legged final run"></a>
 
-이륜 다리 로봇 균형·주행 강화학습, MuJoCo 검증, Jetson 배포 스펙
+순찰용 이륜 다리 로봇 균형·주행 강화학습, System ID·Domain Randomization으로 실기 적용 (경사 15°, 계단 8 cm)
 
 `IsaacLab` `MuJoCo` `Jetson`
 
