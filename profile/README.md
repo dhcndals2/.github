@@ -19,7 +19,7 @@
 
 순찰용 이륜 다리 로봇 균형·주행 강화학습, System ID·Domain Randomization으로 실기 적용 (경사 15°, 계단 8 cm)
 
-`IsaacLab` `MuJoCo` `Jetson`
+`IsaacLab` `VLA` `Jetson`
 
 ▶ [최종 주행 영상](https://youtu.be/F-gNUBWQmbg)
 
