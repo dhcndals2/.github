@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" width="100%" alt="dhcndals2 — Robot Learning for Locomotion & Manipulation"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/dhcndals2/.github/main/profile/banner.svg" width="100%" alt="dhcndals2 — Robot Learning for Locomotion & Manipulation"></p>
 
 <p align="center">
 강화학습과 비전으로 로봇이 <b>걷고</b>(Locomotion) <b>다루게</b>(Manipulation) 만들고,<br>
