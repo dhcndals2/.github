@@ -74,6 +74,8 @@
 
 - 🐕 **Quadruped Locomotion** — 52 kg 4족 로봇 MoE-CTS 보행 정책, 지연·접촉 랜덤화로 sim-to-real 해결, 실기 배포
 - 🖐 **Dexterous Hand Manipulation** — 로봇 손 in-hand 큐브 재배치 RL, Newton·MuJoCo sim2sim, 실기 시연
+- 🦾 **Industrial Arm Reach RL** — YBL603 6축 로봇팔 목표 자세 도달 RL, 식별된 물리 파라미터 기반 sim2real, 실기 테스트
+- 🗺 **Quadruped Autonomy** — 자체 보행 정책 위 3D LiDAR·뎁스 카메라 SLAM과 클릭 목표 자율주행, 실기 테스트
 
 ## 📚 Study
 
