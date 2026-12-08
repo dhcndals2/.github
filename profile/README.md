@@ -14,6 +14,9 @@
 <td width="50%" valign="top">
 
 ### 🛞 [Wheel-Legged Balance RL](https://github.com/dhcndals2/wheel-legged-balance-rl)
+
+<a href="https://github.com/dhcndals2/wheel-legged-balance-rl"><img src="https://raw.githubusercontent.com/dhcndals2/wheel-legged-balance-rl/main/media/final_run.gif" height="170" alt="Wheel-legged final run"></a>
+
 이륜 다리 로봇 균형·주행 강화학습, MuJoCo 검증, Jetson 배포 스펙
 
 `IsaacLab` `MuJoCo` `Jetson`
@@ -24,6 +27,9 @@
 <td width="50%" valign="top">
 
 ### 📦 [Conveyor Dynamic Grasping](https://github.com/dhcndals2/conveyor-dynamic-grasping-dobot)
+
+<a href="https://github.com/dhcndals2/conveyor-dynamic-grasping-dobot"><img src="https://raw.githubusercontent.com/dhcndals2/conveyor-dynamic-grasping-dobot/main/media/dynamic_pick_top.gif" height="170" alt="Conveyor dynamic picking"></a>
+
 움직이는 컨베이어 위 물체를 위치 예측으로 동적 파지, TurtleBot 물류 연동
 
 `RealSense` `OpenCV` `YOLO` `ROS 2`
@@ -36,6 +42,9 @@
 <td width="50%" valign="top">
 
 ### 🏭 [Pipe Inspection Robot](https://github.com/dhcndals2/pipe-inspection-spot-navigation)
+
+<a href="https://github.com/dhcndals2/pipe-inspection-spot-navigation"><img src="https://raw.githubusercontent.com/dhcndals2/pipe-inspection-spot-navigation/main/media/arm_pipe_grasp.gif" height="170" alt="Vision pipe grasping"></a>
+
 4족 로봇 공장 정찰·자율주행 + 로봇팔 카메라 기반 파이프 파지
 
 `Isaac Sim` `Nav2` `VSLAM` `OpenCV`
@@ -46,6 +55,9 @@
 <td width="50%" valign="top">
 
 ### 🐾 [SpotMicro: RL → Classic Control](https://github.com/dhcndals2/spotmicro-rl-to-classic-control)
+
+<a href="https://github.com/dhcndals2/spotmicro-rl-to-classic-control"><img src="https://raw.githubusercontent.com/dhcndals2/spotmicro-rl-to-classic-control/main/media/rhythm_gait.gif" height="170" alt="Kinematic rhythm gait"> <img src="https://raw.githubusercontent.com/dhcndals2/spotmicro-rl-to-classic-control/main/media/rl_sim2real.gif" height="170" alt="RL sim2real attempt"></a>
+
 소형 4족 로봇 RL 보행 시도와 전통 제어로의 전환
 
 `IsaacLab` `RSL-RL`
