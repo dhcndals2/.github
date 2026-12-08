@@ -18,6 +18,8 @@
 
 `IsaacLab` `MuJoCo` `Jetson`
 
+▶ [최종 주행 영상](https://youtu.be/F-gNUBWQmbg)
+
 </td>
 <td width="50%" valign="top">
 
@@ -25,6 +27,8 @@
 움직이는 컨베이어 위 물체를 위치 예측으로 동적 파지, TurtleBot 물류 연동
 
 `RealSense` `OpenCV` `YOLO` `ROS 2`
+
+▶ [동적 파지 시연 영상](https://youtu.be/Z0qvafFUvIA)
 
 </td>
 </tr>
@@ -36,6 +40,8 @@
 
 `Isaac Sim` `Nav2` `VSLAM` `OpenCV`
 
+▶ [로봇팔 파지](https://youtu.be/NwCqFhz5wDg) · [Spot 주행](https://youtu.be/TTipvfklD_Y)
+
 </td>
 <td width="50%" valign="top">
 
@@ -44,9 +50,13 @@
 
 `IsaacLab` `RSL-RL`
 
+▶ [리듬 보행 영상](https://youtu.be/OLqVP53Pvm0)
+
 </td>
 </tr>
 </table>
+
+<p align="center"><a href="https://www.youtube.com/@%EA%B4%91%EC%A3%BC_3%EB%B0%98_%EC%98%A4%EC%B6%A9%EB%AF%BC"><img src="https://img.shields.io/badge/YouTube-프로젝트%20시연%20영상-FF0000?style=flat-square&logo=youtube&logoColor=white" height="24"></a></p>
 
 ## 🏢 Industry Work <sub>(company, private)</sub>
 
