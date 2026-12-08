@@ -21,6 +21,7 @@
 | 🐾 | [**SpotMicro: RL → Classic Control**](https://github.com/dhcndals2/spotmicro-rl-to-classic-control) | 소형 4족 로봇 RL 보행 시도와 전통 제어로의 전환 | IsaacLab · RSL-RL |
 | 📦 | [**Conveyor Dynamic Grasping**](https://github.com/dhcndals2/conveyor-dynamic-grasping-dobot) | 움직이는 컨베이어 위 물체를 위치 예측으로 동적 파지, TurtleBot 물류 연동 | RealSense · OpenCV · YOLO · ROS 2 |
 | 📚 | [**SSAFY Coursework**](https://github.com/dhcndals2/ssafy-coursework) | 로봇 수학, ROS 2, Vue/Node 과제 | MATLAB · ROS 2 · Vue |
+| 🧩 | [**SSAFY Algorithm**](https://github.com/dhcndals2/ssafy-algorithm) | SW 역량테스트 모의·그래프·시뮬레이션 문제 풀이 | C++ |
 
 <br>
 
