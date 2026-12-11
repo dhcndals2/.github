@@ -11,6 +11,21 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🐕 [Quadruped MoE-CTS Locomotion (52 kg, 실기 배포)](https://github.com/dhcndals2/quadruped_moe_cts_showcase)
+
+<a href="https://github.com/dhcndals2/quadruped_moe_cts_showcase"><img src="https://raw.githubusercontent.com/dhcndals2/quadruped_moe_cts_showcase/main/media/s92d_real.gif" height="200" alt="52 kg quadruped real-robot walking (S92d)"></a> <a href="https://github.com/dhcndals2/quadruped_moe_cts_showcase"><img src="https://raw.githubusercontent.com/dhcndals2/quadruped_moe_cts_showcase/main/media/sim2sim.gif" height="200" alt="MuJoCo sim2sim"></a>
+
+52 kg 자작 4족 로봇 강화학습 보행 정책 단독 개발. 실기 로그로 제어 지연(실기 약 60 ms)을 Sim-to-Real Gap 주원인으로 규명하고, 지연·접촉 랜덤화로 실기 발 미끄러짐 해소 (최종 S92d 실기 배포)
+
+`IsaacLab` `MoE-CTS` `PPO` `MuJoCo sim2sim`
+
+▶ [실기 보행 영상](https://github.com/dhcndals2/quadruped_moe_cts_showcase/blob/main/video/s92d_real.mp4) · [sim2sim 영상](https://github.com/dhcndals2/quadruped_moe_cts_showcase/blob/main/video/sim2sim.mp4)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🛞 [X-STRIX: Wheel-Legged Patrol RL](https://github.com/dhcndals2/wheel-legged-balance-rl)
@@ -70,12 +85,12 @@
 
 <p align="center"><a href="https://www.youtube.com/@%EA%B4%91%EC%A3%BC_3%EB%B0%98_%EC%98%A4%EC%B6%A9%EB%AF%BC"><img src="https://img.shields.io/badge/YouTube-프로젝트%20시연%20영상-FF0000?style=flat-square&logo=youtube&logoColor=white" height="24"></a></p>
 
-## 🏢 Industry Work <sub>(company, private)</sub>
+## 🏢 Industry Work <sub>(company)</sub>
 
-- 🐕 **Quadruped Locomotion** — 52 kg 4족 로봇 MoE-CTS 보행 정책, 지연·접촉 랜덤화로 sim-to-real 해결, 실기 배포
-- 🖐 **Dexterous Hand Manipulation** — 로봇 손 in-hand 큐브 재배치 RL, Newton·MuJoCo sim2sim, 실기 시연
-- 🦾 **Industrial Arm Reach RL** — YBL603 6축 로봇팔 목표 자세 도달 RL, 식별된 물리 파라미터 기반 sim2real, 실기 테스트
-- 🗺 **Quadruped Autonomy** — 자체 보행 정책 위 3D LiDAR·뎁스 카메라 SLAM과 클릭 목표 자율주행, 실기 테스트
+- 🐕 **Quadruped Locomotion** — 52 kg 4족 로봇 MoE-CTS 보행 정책, 지연·접촉 랜덤화로 sim-to-real 해결, 실기 배포 ([과정·결과 공개](https://github.com/dhcndals2/quadruped_moe_cts_showcase))
+- 🦾 **Industrial Arm Reach RL** — 6축 로봇팔 목표 자세 도달 RL, 식별된 물리 파라미터 기반 sim2real, 실기 구동 확인 (개발 단계, private)
+- 🗺 **Quadruped Autonomy** — 자체 보행 정책 위 3D LiDAR·뎁스 카메라 SLAM과 클릭 목표 자율주행, 실기 테스트 (개발 단계, private)
+- 🖐 **Dexterous Hand Manipulation (보조)** — 타 인원이 학습한 로봇 손 큐브 재배치 정책의 MuJoCo 검증 및 실기 제어기 연동 (private)
 
 ## 📚 Study
 
